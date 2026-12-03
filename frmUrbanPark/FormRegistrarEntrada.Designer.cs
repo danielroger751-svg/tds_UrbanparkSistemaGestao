@@ -28,7 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmRegistrarEntrada));
             grpBuscarVeiculo = new GroupBox();
+            pictureBox1 = new PictureBox();
             mskPlacaVeiculo = new MaskedTextBox();
             lblPlacaVeiculo = new Label();
             btnBuscarPorPlaca = new Button();
@@ -44,19 +46,25 @@
             txtNomeCliente = new TextBox();
             lblCorModelo = new Label();
             lblCliente = new Label();
-            btnRegistrarEntrada = new Button();
-            btnCancelar = new Button();
-            panel1 = new Panel();
             BannerEntrada = new PictureBox();
+            btnCancelar = new Button();
+            btnRegistrarEntrada = new Button();
+            pictureBox2 = new PictureBox();
+            pictureBox3 = new PictureBox();
+            panel1 = new Panel();
             grpBuscarVeiculo.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             grpMovimentacao.SuspendLayout();
             grpDadosVeiculo.SuspendLayout();
-            panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)BannerEntrada).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
+            panel1.SuspendLayout();
             SuspendLayout();
             // 
             // grpBuscarVeiculo
             // 
+            grpBuscarVeiculo.Controls.Add(pictureBox1);
             grpBuscarVeiculo.Controls.Add(mskPlacaVeiculo);
             grpBuscarVeiculo.Controls.Add(lblPlacaVeiculo);
             grpBuscarVeiculo.Controls.Add(btnBuscarPorPlaca);
@@ -69,11 +77,22 @@
             grpBuscarVeiculo.TabStop = false;
             grpBuscarVeiculo.Text = "Buscar Veículo";
             // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = SystemColors.HotTrack;
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(419, 38);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(25, 27);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 3;
+            pictureBox1.TabStop = false;
+            // 
             // mskPlacaVeiculo
             // 
             mskPlacaVeiculo.Location = new Point(157, 38);
             mskPlacaVeiculo.Name = "mskPlacaVeiculo";
-            mskPlacaVeiculo.Size = new Size(133, 27);
+            mskPlacaVeiculo.Size = new Size(223, 27);
             mskPlacaVeiculo.TabIndex = 2;
             // 
             // lblPlacaVeiculo
@@ -89,17 +108,20 @@
             // 
             // btnBuscarPorPlaca
             // 
-            btnBuscarPorPlaca.Font = new Font("Segoe UI", 9.75F);
-            btnBuscarPorPlaca.ForeColor = SystemColors.ActiveCaptionText;
+            btnBuscarPorPlaca.BackColor = SystemColors.HotTrack;
+            btnBuscarPorPlaca.FlatStyle = FlatStyle.Popup;
+            btnBuscarPorPlaca.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnBuscarPorPlaca.ForeColor = Color.White;
             btnBuscarPorPlaca.Image = Properties.Resources.IcoPesquisaAzul;
             btnBuscarPorPlaca.ImageAlign = ContentAlignment.MiddleLeft;
-            btnBuscarPorPlaca.Location = new Point(365, 38);
+            btnBuscarPorPlaca.Location = new Point(416, 32);
             btnBuscarPorPlaca.Name = "btnBuscarPorPlaca";
             btnBuscarPorPlaca.Size = new Size(155, 38);
             btnBuscarPorPlaca.TabIndex = 0;
             btnBuscarPorPlaca.Text = "Buscar por Placa";
+            btnBuscarPorPlaca.TextAlign = ContentAlignment.MiddleRight;
             btnBuscarPorPlaca.TextImageRelation = TextImageRelation.ImageBeforeText;
-            btnBuscarPorPlaca.UseVisualStyleBackColor = true;
+            btnBuscarPorPlaca.UseVisualStyleBackColor = false;
             btnBuscarPorPlaca.Click += btnBuscarPorPlaca_Click;
             // 
             // grpMovimentacao
@@ -112,9 +134,9 @@
             grpMovimentacao.Controls.Add(txtVagaSelecionada);
             grpMovimentacao.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             grpMovimentacao.ForeColor = SystemColors.HotTrack;
-            grpMovimentacao.Location = new Point(428, 225);
+            grpMovimentacao.Location = new Point(421, 225);
             grpMovimentacao.Name = "grpMovimentacao";
-            grpMovimentacao.Size = new Size(348, 152);
+            grpMovimentacao.Size = new Size(355, 152);
             grpMovimentacao.TabIndex = 2;
             grpMovimentacao.TabStop = false;
             grpMovimentacao.Text = "Movimentação";
@@ -190,7 +212,7 @@
             grpDadosVeiculo.ForeColor = SystemColors.HotTrack;
             grpDadosVeiculo.Location = new Point(20, 225);
             grpDadosVeiculo.Name = "grpDadosVeiculo";
-            grpDadosVeiculo.Size = new Size(375, 152);
+            grpDadosVeiculo.Size = new Size(380, 152);
             grpDadosVeiculo.TabIndex = 3;
             grpDadosVeiculo.TabStop = false;
             grpDadosVeiculo.Text = "Dados do Veículo";
@@ -233,33 +255,78 @@
             lblCliente.TabIndex = 0;
             lblCliente.Text = "Cliente:";
             // 
-            // btnRegistrarEntrada
+            // BannerEntrada
             // 
-            btnRegistrarEntrada.BackColor = Color.FromArgb(223, 247, 231);
-            btnRegistrarEntrada.Image = Properties.Resources.icoConfirmado;
-            btnRegistrarEntrada.ImageAlign = ContentAlignment.MiddleLeft;
-            btnRegistrarEntrada.Location = new Point(526, 15);
-            btnRegistrarEntrada.Name = "btnRegistrarEntrada";
-            btnRegistrarEntrada.Size = new Size(148, 23);
-            btnRegistrarEntrada.TabIndex = 4;
-            btnRegistrarEntrada.Text = "Registrar Entrada";
-            btnRegistrarEntrada.UseVisualStyleBackColor = false;
+            BannerEntrada.Dock = DockStyle.Top;
+            BannerEntrada.Image = (Image)resources.GetObject("BannerEntrada.Image");
+            BannerEntrada.Location = new Point(0, 0);
+            BannerEntrada.Name = "BannerEntrada";
+            BannerEntrada.Size = new Size(800, 81);
+            BannerEntrada.SizeMode = PictureBoxSizeMode.StretchImage;
+            BannerEntrada.TabIndex = 6;
+            BannerEntrada.TabStop = false;
             // 
             // btnCancelar
             // 
-            btnCancelar.BackColor = Color.FromArgb(254, 224, 221);
+            btnCancelar.BackColor = Color.FromArgb(192, 0, 0);
+            btnCancelar.FlatStyle = FlatStyle.Popup;
+            btnCancelar.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnCancelar.ForeColor = Color.White;
             btnCancelar.Image = Properties.Resources.IcoCancelar;
             btnCancelar.ImageAlign = ContentAlignment.MiddleLeft;
-            btnCancelar.Location = new Point(680, 15);
+            btnCancelar.Location = new Point(684, 9);
             btnCancelar.Name = "btnCancelar";
-            btnCancelar.Size = new Size(108, 23);
+            btnCancelar.Size = new Size(92, 35);
             btnCancelar.TabIndex = 5;
             btnCancelar.Text = "Cancelar";
+            btnCancelar.TextAlign = ContentAlignment.MiddleRight;
             btnCancelar.UseVisualStyleBackColor = false;
+            btnCancelar.Click += btnCancelar_Click;
+            // 
+            // btnRegistrarEntrada
+            // 
+            btnRegistrarEntrada.BackColor = Color.Green;
+            btnRegistrarEntrada.FlatStyle = FlatStyle.Popup;
+            btnRegistrarEntrada.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnRegistrarEntrada.ForeColor = Color.White;
+            btnRegistrarEntrada.Image = Properties.Resources.icoConfirmado;
+            btnRegistrarEntrada.ImageAlign = ContentAlignment.MiddleLeft;
+            btnRegistrarEntrada.Location = new Point(523, 9);
+            btnRegistrarEntrada.Name = "btnRegistrarEntrada";
+            btnRegistrarEntrada.Size = new Size(136, 35);
+            btnRegistrarEntrada.TabIndex = 4;
+            btnRegistrarEntrada.Text = "Registrar Entrada";
+            btnRegistrarEntrada.TextAlign = ContentAlignment.MiddleRight;
+            btnRegistrarEntrada.UseVisualStyleBackColor = false;
+            btnRegistrarEntrada.Click += btnRegistrarEntrada_Click_1;
+            // 
+            // pictureBox2
+            // 
+            pictureBox2.BackColor = Color.Green;
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(525, 12);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(28, 29);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.TabIndex = 6;
+            pictureBox2.TabStop = false;
+            // 
+            // pictureBox3
+            // 
+            pictureBox3.BackColor = Color.FromArgb(192, 0, 0);
+            pictureBox3.Image = (Image)resources.GetObject("pictureBox3.Image");
+            pictureBox3.Location = new Point(688, 12);
+            pictureBox3.Name = "pictureBox3";
+            pictureBox3.Size = new Size(28, 29);
+            pictureBox3.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox3.TabIndex = 7;
+            pictureBox3.TabStop = false;
             // 
             // panel1
             // 
             panel1.BackColor = SystemColors.ActiveCaption;
+            panel1.Controls.Add(pictureBox3);
+            panel1.Controls.Add(pictureBox2);
             panel1.Controls.Add(btnRegistrarEntrada);
             panel1.Controls.Add(btnCancelar);
             panel1.Dock = DockStyle.Bottom;
@@ -267,17 +334,6 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(800, 50);
             panel1.TabIndex = 7;
-            // 
-            // BannerEntrada
-            // 
-            BannerEntrada.Dock = DockStyle.Top;
-            BannerEntrada.Image = Properties.Resources.BannerEntrada4;
-            BannerEntrada.Location = new Point(0, 0);
-            BannerEntrada.Name = "BannerEntrada";
-            BannerEntrada.Size = new Size(800, 70);
-            BannerEntrada.SizeMode = PictureBoxSizeMode.StretchImage;
-            BannerEntrada.TabIndex = 6;
-            BannerEntrada.TabStop = false;
             // 
             // FrmRegistrarEntrada
             // 
@@ -289,17 +345,21 @@
             Controls.Add(grpDadosVeiculo);
             Controls.Add(grpMovimentacao);
             Controls.Add(grpBuscarVeiculo);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "FrmRegistrarEntrada";
-            Text = "Registrar Entrada";
+            Text = "Registro De Entradas";
             Load += FrmRegistrarEntrada_Load;
             grpBuscarVeiculo.ResumeLayout(false);
             grpBuscarVeiculo.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             grpMovimentacao.ResumeLayout(false);
             grpMovimentacao.PerformLayout();
             grpDadosVeiculo.ResumeLayout(false);
             grpDadosVeiculo.PerformLayout();
-            panel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)BannerEntrada).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
+            panel1.ResumeLayout(false);
             ResumeLayout(false);
         }
 
@@ -308,8 +368,6 @@
         private GroupBox grpMovimentacao;
         private GroupBox grpDadosVeiculo;
         private Button btnBuscarPorPlaca;
-        private Button btnRegistrarEntrada;
-        private Button btnCancelar;
         private Label lblPlacaVeiculo;
         private MaskedTextBox mskPlacaVeiculo;
         private Label lblCliente;
@@ -322,7 +380,12 @@
         private DateTimePicker dtInfoDtEntrada;
         private DateTimePicker dtInfoHrEntrada;
         private Label lblHoraEntrada;
-        private Panel panel1;
         private PictureBox BannerEntrada;
+        private PictureBox pictureBox1;
+        private Button btnCancelar;
+        private Button btnRegistrarEntrada;
+        private PictureBox pictureBox2;
+        private PictureBox pictureBox3;
+        private Panel panel1;
     }
 }

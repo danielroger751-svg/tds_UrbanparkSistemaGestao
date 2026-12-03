@@ -30,16 +30,16 @@
         {
             picStatusVaga = new PictureBox();
             lblNumeroVaga = new Label();
+            lbl_TipoVaga = new Label();
             ((System.ComponentModel.ISupportInitialize)picStatusVaga).BeginInit();
             SuspendLayout();
             // 
             // picStatusVaga
             // 
             picStatusVaga.Image = Properties.Resources.carIconVerde;
-            picStatusVaga.Location = new Point(47, 76);
-            picStatusVaga.Margin = new Padding(3, 4, 3, 4);
+            picStatusVaga.Location = new Point(41, 57);
             picStatusVaga.Name = "picStatusVaga";
-            picStatusVaga.Size = new Size(52, 55);
+            picStatusVaga.Size = new Size(46, 41);
             picStatusVaga.TabIndex = 0;
             picStatusVaga.TabStop = false;
             // 
@@ -49,29 +49,42 @@
             lblNumeroVaga.Font = new Font("Arial Narrow", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblNumeroVaga.Location = new Point(0, 0);
             lblNumeroVaga.Name = "lblNumeroVaga";
-            lblNumeroVaga.Size = new Size(149, 72);
+            lblNumeroVaga.Size = new Size(128, 54);
             lblNumeroVaga.TabIndex = 1;
             lblNumeroVaga.Text = "01";
             lblNumeroVaga.TextAlign = ContentAlignment.MiddleCenter;
+            lblNumeroVaga.Click += lblNumeroVaga_Click;
+            // 
+            // lbl_TipoVaga
+            // 
+            lbl_TipoVaga.AutoSize = true;
+            lbl_TipoVaga.Location = new Point(44, 105);
+            lbl_TipoVaga.Name = "lbl_TipoVaga";
+            lbl_TipoVaga.Size = new Size(38, 15);
+            lbl_TipoVaga.TabIndex = 2;
+            lbl_TipoVaga.Text = "label1";
             // 
             // ctrStatusVagas
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(223, 247, 231);
+            BorderStyle = BorderStyle.FixedSingle;
+            Controls.Add(lbl_TipoVaga);
             Controls.Add(lblNumeroVaga);
             Controls.Add(picStatusVaga);
-            Margin = new Padding(3, 4, 3, 4);
             Name = "ctrStatusVagas";
-            Size = new Size(149, 173);
+            Size = new Size(128, 128);
             Load += ctrStatusVagas_Load;
             ((System.ComponentModel.ISupportInitialize)picStatusVaga).EndInit();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
 
         private PictureBox picStatusVaga;
         private Label lblNumeroVaga;
+        private Label lbl_TipoVaga;
     }
 }

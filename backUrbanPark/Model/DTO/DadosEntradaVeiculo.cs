@@ -61,5 +61,5 @@ namespace backUrbanPark.Model.DTO
             };
         }
     }
-
+ 
 }
