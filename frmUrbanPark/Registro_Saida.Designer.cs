@@ -80,6 +80,7 @@
             // 
             // textBox3
             // 
+            textBox3.BackColor = SystemColors.ScrollBar;
             textBox3.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             textBox3.Location = new Point(118, 92);
             textBox3.Name = "textBox3";
@@ -88,6 +89,7 @@
             // 
             // textBox2
             // 
+            textBox2.BackColor = SystemColors.ScrollBar;
             textBox2.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             textBox2.Location = new Point(118, 62);
             textBox2.Name = "textBox2";
@@ -96,6 +98,7 @@
             // 
             // textBox1
             // 
+            textBox1.BackColor = SystemColors.ScrollBar;
             textBox1.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             textBox1.Location = new Point(118, 31);
             textBox1.Name = "textBox1";
@@ -161,6 +164,7 @@
             // 
             // textBox6
             // 
+            textBox6.BackColor = SystemColors.ScrollBar;
             textBox6.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             textBox6.Location = new Point(75, 27);
             textBox6.Name = "textBox6";
@@ -170,6 +174,7 @@
             // 
             // textBox5
             // 
+            textBox5.BackColor = SystemColors.ScrollBar;
             textBox5.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             textBox5.Location = new Point(75, 116);
             textBox5.Name = "textBox5";
@@ -179,6 +184,7 @@
             // 
             // textBox4
             // 
+            textBox4.BackColor = SystemColors.ScrollBar;
             textBox4.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             textBox4.Location = new Point(75, 74);
             textBox4.Name = "textBox4";

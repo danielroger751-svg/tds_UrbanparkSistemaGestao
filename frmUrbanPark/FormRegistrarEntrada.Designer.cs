@@ -90,6 +90,7 @@
             // 
             // mskPlacaVeiculo
             // 
+            mskPlacaVeiculo.BackColor = SystemColors.ScrollBar;
             mskPlacaVeiculo.Location = new Point(157, 38);
             mskPlacaVeiculo.Name = "mskPlacaVeiculo";
             mskPlacaVeiculo.Size = new Size(223, 27);
@@ -196,7 +197,7 @@
             // 
             // txtVagaSelecionada
             // 
-            txtVagaSelecionada.BackColor = SystemColors.Menu;
+            txtVagaSelecionada.BackColor = SystemColors.ScrollBar;
             txtVagaSelecionada.Location = new Point(150, 35);
             txtVagaSelecionada.Name = "txtVagaSelecionada";
             txtVagaSelecionada.Size = new Size(167, 25);
